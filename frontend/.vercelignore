@@ -1,0 +1,13 @@
+.env
+.env.local
+.env.*.local
+.vercel
+node_modules
+.nuxt
+.output
+.data
+.DS_Store
+.vercel-local-page.png
+.vercel-product-card.png
+.vercel-deployed-product-card.png
+npm-debug.log*
